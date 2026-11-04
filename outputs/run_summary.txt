@@ -1,0 +1,18 @@
+Rows: 150
+Columns: 5
+Rows dropped for missing values: 0
+Exact duplicate rows (retained): 3
+Rows with non-positive measurement: 0
+Species counts:
+species
+setosa        50
+versicolor    50
+virginica     50
+
+Mean petal length (cm):
+setosa        1.46
+versicolor    4.26
+virginica     5.55
+
+Petal length-width correlation: 0.963
+Description word count: 205
